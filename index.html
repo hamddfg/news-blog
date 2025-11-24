@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthLife Blog - Your Guide to Wellness</title>
+    <link href="style.css" rel="stylesheet" type="text/css" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <i class="fas fa-heartbeat"></i>
+                    <span>HealthLife</span>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#articles">Articles</a></li>
+                    <li><a href="#categories">Categories</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Your Health Journey</h1>
+            <p>Discover expert tips, wellness advice, and the latest health trends to live your best life.</p>
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Search health topics...">
+                <button id="searchBtn"><i class="fas fa-search"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Articles -->
+    <section id="articles" class="featured-articles">
+        <div class="container">
+            <h2>Latest Health Articles</h2>
+            <div class="articles-grid" id="articlesGrid">
+                <!-- Articles will be loaded here by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Signup -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Stay Updated with Health Tips</h2>
+                <p>Subscribe to our newsletter for the latest health insights delivered to your inbox.</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <input type="email" id="emailInput" placeholder="Enter your email address" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+                <div id="newsletterMessage" class="message"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>About HealthLife Blog</h2>
+                    <p>We are dedicated to providing you with accurate, evidence-based health information to help you make informed decisions about your wellness journey. Our team of health professionals and writers bring you the latest research and practical tips for a healthier lifestyle.</p>
+                    <div class="stats">
+                        <div class="stat">
+                            <span class="stat-number">10K+</span>
+                            <span class="stat-label">Happy Readers</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">500+</span>
+                            <span class="stat-label">Health Articles</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Expert Contributors</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <i class="fas fa-user-md"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2>Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <span>info@healthlifeblog.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <span>+1 (555) 123-4567</span>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span>123 Health St, Wellness City, WC 12345</span>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit">Send Message</button>
+                </form>
+            </div>
+            <div id="contactMessage" class="message"></div>
+        </div>
+    </section>
+    <section id="categories" class="categories-section">
+  <div class="container">
+    <h2>Explore Health Categories</h2>
+    <div class="categories-grid">
+      <a href="nutrition.html" style="text-decoration: none; color: inherit;">
+      <div class="category-card nutrition"> 
+        <h3>Nutrition</h3>
+        <p>Discover healthy eating habits, superfoods, and nutrition tips for a balanced lifestyle.</p>
+      </div>
+      </a>
+
+        <a href="fitness.html" style="text-decoration: none; color: inherit;"> 
+      <div class="category-card fitness">
+        <h3>Fitness</h3>
+        <p>Explore workouts, exercise plans, and tips to keep your body strong and active.</p>
+      </div>
+      </a>
+
+      <a href="mental health.html" style="text-decoration: none; color: inherit;">
+      <div class="category-card mental" >
+        <h3>Mental Health</h3>
+        <p>Learn how to take care of your mental well-being and manage stress effectively.</p>
+      </div>
+      </a>
+
+      <a href="life style.html" style="text-decoration: none; color: inherit;">
+      <div class="category-card lifestyle" >
+        <h3>Lifestyle</h3>
+        <p>Find tips for better sleep, daily routines, and living a holistic healthy life.</p>
+      </div>
+      </a>
+      
+    </div>
+  </div>
+</section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo">
+                        <i class="fas fa-heartbeat"></i>
+                        <span>HealthLife</span>
+                    </div>
+                    <p>Your trusted source for health and wellness information.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="https://www.youtube.com/@theavengerstudio3"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#articles">Articles</a></li>
+                        <li><a href="#categories">Categories</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="#nutration">Nutrition</a></li>
+                        <li><a href="#fitness">Fitness</a></li>
+                        <li><a href="#mental-health">Mental Health</a></li>
+                        <li><a href="#lifestyle">Lifestyle</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <p><i class="fas fa-envelope"></i> info@healthlifeblog.com</p>
+                    <p><i class="fas fa-phone"></i> +1 (555) 123-4567</p>
+                </div>
+            </div>
+            <!-- Footer Ad Section -->
+<div class="ad-container" style="text-align:center; padding:20px 0;">
+    <!-- Google AdSense Code Here -->
+</div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 HealthLife Blog. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

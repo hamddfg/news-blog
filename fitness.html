@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fitness</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f0f2f5;
+    }
+
+    h1 {
+      text-align: center;
+      padding: 30px 0;
+      background-color: #1abc9c;
+      color: white;
+      margin-bottom: 30px;
+    }
+
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 0 30px 50px;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+
+    .card:hover {
+      transform: scale(1.03);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    .card-content h3 {
+      margin: 0 0 10px;
+      font-size: 20px;
+      color: #333;
+    }
+
+    .card-content p {
+      margin: 0;
+      color: #555;
+      font-size: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Fitness</h1>
+
+  <div class="container">
+    <div class="card">
+      <img src="full.jpeg" alt="Workout 1">
+      <div class="card-content">
+        <h3>Full Body Workout</h3>
+        <p>Engage all major muscle groups for strength and endurance.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="cardio.jpeg" alt="Cardio">
+      <div class="card-content">
+        <h3>Cardio Training</h3>
+        <p>Boost heart health and burn fat with regular cardio.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="yoga.jpeg" alt="Yoga">
+      <div class="card-content">
+        <h3>Yoga</h3>
+        <p>Improve flexibility, breathing, and mental focus.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="sterenth.jpeg" alt="Strength Training">
+      <div class="card-content">
+        <h3>Strength Training</h3>
+        <p>Build lean muscles and improve posture.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="stretching.jpeg" alt="Stretching">
+      <div class="card-content">
+        <h3>Stretching</h3>
+        <p>Prevent injuries and maintain joint mobility.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="ab workout.jpeg" alt="Abs Workout">
+      <div class="card-content">
+        <h3>Abs Workout</h3>
+        <p>Tone your core and improve balance with ab exercises.</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="home workout.jpeg" alt="Home Workout">
+      <div class="card-content">
+        <h3>Home Workout</h3>
+        <p>Stay fit at home with simple and effective routines.</p>
+      </div>
+    </div>
+
+    <div class="card">
+     <img src="runing.jpeg" alt="Running">
+      <div class="card-content">
+        <h3>Running</h3>
+        <p>Improve stamina, heart health, and mood.</p>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>   
